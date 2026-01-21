@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="icons/favicon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet.css">
+    <link rel="stylesheet" href="stylesheet.css">
+    <title>Layla Augusta | Front-End Developer — http_dev62</title>
+    <meta name="description" content="Portfolio of Layla Augusta, a front-end developer focused on modern interfaces, web animations, and interactive user experiences.">  
+</head>
+<body>
+  <section id="intro">
+    <video id="introVideo" preload="auto" playsinline>
+      <source src="video intro/Intro - Portifólio Http_dev62.mp4" type="video/mp4">
+    </video>
+    <button id="startBtn" type="button">Open Portal</button>
+    <button id="skipBtn" type="button">Skip</button>
+  </section>
+  <!--portfolio-->
+  <section id="portfolio">
+    <header class="site-header">
+      <h1><a class="logo" href="#">@http_dev62 </a></h1>
+      <nav aria-label="Main navigation">
+        <ul class="menu__list">
+          <li><a class="menu__list-link" href="#section1">About Me</a></li>
+          <li><a class="menu__list-link" href="#section2">Skills</a></li>
+          <li><a class="menu__list-link" href="#section3">Projects</a></li>
+          <li><a class="hire-me" href="#contact">
+                <span>Hire me</span>
+                <img src="icons/send.svg" alt="Send messsage icon" class="icon">
+                </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-context">
+            <h1 class="hero-title">Hello <span>Stranger</span>!</h1>
+            <span class="typing-text" id="typingText"></span>
+             <p class="hero-subtitle">Transforming ideas<br>into stunning web 
+                <span>experiences.</span>
+            </p>
+         </div>
+        <img src="imgs/Mascote - Oficial 1.png" alt="Mascote Flutuante tech" class="hero-mascote">
+        </section>
+        <div class="section-divider" aria-hidden="true"></div>
+        <section id="section1">
+            <div class="about-text">
+            <h2> About Me</h2>
+            <p>I’m 24 years old and have completed my degree in Systems Analysis and Development at Cruzeiro do Sul.
+                <strong>I learn best by doing — exploring problems, testing ideas, and refining solutions until they make sense.</strong>
+                I adapt quickly to new challenges, enjoy understanding how things work beneath the surface, and I’m always looking for opportunities to grow, contribute, and build something meaningful alongside others.</p>
+            </div>
+        </section>
+        <div class="section-divider" aria-hidden="true"></div>
+      <section id="section2">
+        <div class="skills-card">
+            <h2>Skills & Technologies</h2>
+            <p class="skills-text">Core tools I use and keep sharpening.</p>
+            <div class="skills-icons">
+                <img src="imgs/html-5_5968267 (1).png" alt="Html logo">
+                <img src="imgs/css-3_5968242.png" alt="Css logo">
+                <img src="imgs/vecteezy_js-icon-transparent-background_48332149.png" alt="JavaScript logo">
+            </div>
+        </div>
+      </section>
+      <div class="section-divider" aria-hidden="true"></div>
+      <section id="section3">
+        <div class="projects-container">
+            <h2>Projects</h2>
+            <p class="projects-text">Front-End Login Page</p>
+              <div class="cards">
+                <div class="card">
+                  <a href="https://laylaagst20.github.io/" target="_blank">
+                    <img src="imgs/Screenshot (2).png" alt="Landing Page Project">
+                  </a>
+                  </div>
+                </div>
+        </div>
+      </section>
+      <div class="section-divider" aria-hidden="true"></div>
+      <section id="contact">
+        <div class="contact-card">
+        <h2>Hire Me</h2>
+        <p>If you’re looking for someone passionat about modern interfaces and clean code, let’s talk.</p>
+        <h3>Let’s work together</h3>
+            <form action="https://laylaaugustausa.getform.com/vz8n3" method="POST">
+                <input type="text" name="name" placeholder="Your name" required>
+                <input type="email" name="email" placeholder="Your email" required>
+                <textarea name="message" placeholder="Tell me about your project" required></textarea>
+                <button type="submit">Send message</button>
+            </form>
+            <p> Or reach me at  
+                <a href="mailto:laylafloripa@gmail.com">laylaaugustausa@gmail.com</a>
+            </p>
+            </div>
+        </section>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+        </div>
+    </main>
+    <footer class="site-footer">
+      <ul class="social">
+        <li><a href="https://github.com/httpdev62" target="_blank" rel="noopener noreferrer"><img src="icons/github_536452.png" width="30" alt="GitHub"></a></li>
+        <li><a href="https://linkedin.com/in/laylaaugusta" target="_blank" rel="noopener noreferrer"><img src="icons/social_15527622.png" width="30" alt="LinkedIn"></a></li>
+        <li><a href="https://discordapp.com/users/840298169555222568" target="_blank" rel="noopener noreferrer"><img src="icons/discord_3670157.png" width="30" alt="Discord"></a></li>
+      </ul>
+      <small>&copy; 2026 - Developed by Layla Augusta</small>
+    </footer>
+  </section>
+  <script src="script.js"></script>
+</body>
+</html>
